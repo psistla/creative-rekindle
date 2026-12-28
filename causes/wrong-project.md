@@ -7,7 +7,7 @@ makes_worse: Pushing through to finish
 
 # Wrong project
 
-You haven't lost your creativity. It has moved. This project has run its course, or was never quite yours, and your energy is waiting somewhere else.
+Your energy has moved to something else. This project may have run its course, or it was never quite yours.
 
 ## Signs
 
@@ -28,11 +28,13 @@ Energy returns when they talk about something else.
 
 **Pause or end this project on purpose.**
 
-Decide, on purpose, to pause or end it. Put it away properly: write a line or two on where it stands, then close the folder or cover the canvas. A clear ending frees up attention that drifting away doesn't. If other people depend on it, talk to them first, or start with a one-week pause.
+Decide, on purpose, to pause or end it. Put it away properly: write a line or two on where it stands, then close the folder or cover the canvas. That way you aren't left half-working on it. If other people depend on it, talk to them first, or start with a one-week pause.
 
 - **Novelist:** put the manuscript in a box with a note saying where you stopped. Spend the week on the short story you keep mentioning.
 - **Programmer:** write a short closing note in the project's README, then archive it.
 - **Quilter:** fold the half-made quilt away with its pattern, and cut one square for the one you keep thinking about.
+
+If you'd like a way in, one [thinking tool](../tools/README.md#by-cause) can help. Pick one that fits this cause, and leave the others.
 
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
@@ -48,4 +50,4 @@ Wanting to drop one project is normal. If you want to drop everything, or no oth
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

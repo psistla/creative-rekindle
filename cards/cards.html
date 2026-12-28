@@ -22,6 +22,13 @@
   .note p { display: flex; align-items: baseline; gap: 2mm; margin: 0 0 3mm; }
   .note i { flex: 1; border-bottom: .75pt solid #000; height: 5mm; }
   .note .hint { display: block; margin: 0; }
+  .tools { columns: 2; column-gap: 8mm; font-size: 10pt; line-height: 1.3; }
+  .tools div { break-inside: avoid; border-top: .5pt solid #000; padding-bottom: 1mm; }
+  .tools h3 { margin-top: 1.5mm; }
+  .tools p { margin-bottom: 1mm; }
+  .leave { font-style: italic; }
+  .prompts { columns: 2; column-gap: 8mm; padding-left: 0; list-style-position: inside; }
+  .prompts li { break-inside: avoid; margin: 0 0 2mm; }
   footer { border-top: 1.5pt solid #000; margin-top: 4mm; padding-top: 2mm; font-size: 11pt; }
   @media print { .card { max-width: none; margin: 0; break-after: page; break-inside: avoid; } .card:last-child { break-after: auto; } }
 </style>
@@ -47,15 +54,15 @@
     <li><strong>Wrong project</strong> <span>Energy returns when they talk about something else</span></li>
   </ul>
   <h3>3. Find that card</h3>
-  <p>Try its one small move for a week, and stop the one thing it names. If two fit and one is Depleted, start with Depleted. If nothing changes after a week, try your second choice. But if you were Depleted and real rest changed nothing, read the box below instead.</p>
+  <p>Try its one small move for a week, and stop the one thing it names. If two fit and one is Depleted, start with Depleted. If nothing changes after a week, try your second choice. The thinking tools page can give you a way in. But if you were Depleted and real rest changed nothing, read the box below instead.</p>
   <p>A slowdown isn't always a problem. Some are the quiet stretch between two pieces of work.</p>
-  <p>These cards are a practical guide, not a medical test. No clinician has reviewed them, and no real cases have tested them yet.</p>
+  <p>These cards are a practical guide, not a medical test. No clinician has reviewed them.</p>
   <footer><strong>If most of life feels flat, not just this work, stop here.</strong> Talk with a doctor, a therapist or someone you trust.
   In danger, or thinking about ending your life? Call your local emergency number, or find a free helpline at <strong>findahelpline.com</strong>.</footer>
 </section>
 <section class="card" id="depleted">
   <h2>Depleted</h2>
-  <p>You are tired, and the tiredness is not about the work. The work is just where you notice it. Making things takes attention and patience, and right now you have little of either left over.</p>
+  <p>You are tired in general, and the work is where you notice it. Making things takes attention and patience, and right now you have little of either left over.</p>
   <h3>Signs</h3>
   <ul>
     <li>You are tired before you begin, not after.</li>
@@ -65,12 +72,12 @@
   <div class="move">
     <h3>This week, try</h3>
     <p class="big">Real rest with an end date and no output</p>
-    <p>Choose an end date about a week away. Until then, make nothing and don't measure anything. The date matters because it turns stopping into a decision and not a slow drift. Rest means whatever restores you: sleep, walking, cooking something simple, seeing a friend.</p>
+    <p>Choose an end date about a week away. Until then, make nothing and don't measure anything. With a date, you have decided to stop. Without one, it is easy to drift. Rest means whatever restores you: sleep, walking, cooking something simple, seeing a friend.</p>
     <p>For example: <strong>Writer:</strong> no drafting, no notes and no "useful" reading until Sunday week. Read something for pleasure, or nothing.</p>
   </div>
   <h3>This week, stop</h3>
   <p class="big">More discipline or a challenge</p>
-  <p>A 30-day challenge or a stricter routine spends energy you don't have. When it fails, you are left tired and ashamed, which is a harder place to start from.</p>
+  <p>A 30-day challenge or a stricter routine spends energy you don't have. If it fails, you may feel ashamed as well as tired, and that is a harder place to start from.</p>
   <p><strong>If a week or two of real rest changes nothing, read the box at the bottom of this page.</strong></p>
   <div class="note">
     <h3>My experiment</h3>
@@ -101,7 +108,7 @@
   </div>
   <h3>This week, stop</h3>
   <p class="big">Treating it as a failure</p>
-  <p>Treating the quiet as failure makes you force the next piece before there is anything in it. It also turns a pleasant pause into a worrying one.</p>
+  <p>If you treat the quiet as failure, you may force the next piece before there is anything in it. It can also turn a pleasant pause into a worrying one.</p>
   <div class="note">
     <h3>My experiment</h3>
     <p>I will try:<i></i></p>
@@ -115,7 +122,7 @@
 </section>
 <section class="card" id="afraid">
   <h2>Afraid</h2>
-  <p>You want to make the thing, and something in you treats it as a risk: being judged, being ordinary, or finding out you can't do it. Fear often looks like perfectionism, research or tidying up.</p>
+  <p>You want to make the thing, and something in you treats it as a risk: being judged, being ordinary, or finding out you can't do it. Fear can look like perfectionism, research or tidying up.</p>
   <h3>Signs</h3>
   <ul>
     <li>You start, then delete, paint over or begin again.</li>
@@ -131,7 +138,7 @@
   </div>
   <h3>This week, stop</h3>
   <p class="big">More planning or research</p>
-  <p>More planning and research feel responsible, but they are a comfortable way of not starting. Every extra day of preparation also raises what the piece has to live up to.</p>
+  <p>More planning and research feel responsible, but they are a comfortable way of not starting. Each extra day of preparation can also raise what the piece has to live up to.</p>
   <div class="note">
     <h3>My experiment</h3>
     <p>I will try:<i></i></p>
@@ -186,7 +193,7 @@
   <div class="move">
     <h3>This week, try</h3>
     <p class="big">A self-chosen constraint or an unfamiliar medium</p>
-    <p>Pick one rule that takes away your usual way out, or try a medium where you are a beginner. Choose it yourself, because a rule set by someone else soon feels like homework.</p>
+    <p>Pick one rule that takes away your usual way out, or try a medium where you are a beginner. Choose it yourself, because a rule set by someone else can feel like homework.</p>
     <p>For example: <strong>Writer:</strong> one page a day using only words of one syllable.</p>
   </div>
   <h3>This week, stop</h3>
@@ -235,7 +242,7 @@
 </section>
 <section class="card" id="crowded-out">
   <h2>Crowded out</h2>
-  <p>Nothing is wrong with your wish to make things. There is no room for it. Work, care, travel or chores fill the time first, and the creative work gets whatever is left, which is usually nothing.</p>
+  <p>You still want to make things, but there is no room for it. Work, care, travel or chores fill the time first, and the creative work gets whatever is left, which is usually nothing.</p>
   <h3>Signs</h3>
   <ul>
     <li>You think about your project often, and with warmth.</li>
@@ -295,7 +302,7 @@
 </section>
 <section class="card" id="wrong-project">
   <h2>Wrong project</h2>
-  <p>You haven't lost your creativity. It has moved. This project has run its course, or was never quite yours, and your energy is waiting somewhere else.</p>
+  <p>Your energy has moved to something else. This project may have run its course, or it was never quite yours.</p>
   <h3>Signs</h3>
   <ul>
     <li>You sound tired talking about this piece, and quick and bright about another.</li>
@@ -306,7 +313,7 @@
   <div class="move">
     <h3>This week, try</h3>
     <p class="big">Pause or end this project on purpose</p>
-    <p>Decide, on purpose, to pause or end it. Put it away properly: write a line or two on where it stands, then close the folder or cover the canvas. A clear ending frees up attention that drifting away doesn't. If other people depend on it, talk to them first, or start with a one-week pause.</p>
+    <p>Decide, on purpose, to pause or end it. Put it away properly: write a line or two on where it stands, then close the folder or cover the canvas. That way you aren't left half-working on it. If other people depend on it, talk to them first, or start with a one-week pause.</p>
     <p>For example: <strong>Novelist:</strong> put the manuscript in a box with a note saying where you stopped. Spend the week on the short story you keep mentioning.</p>
   </div>
   <h3>This week, stop</h3>
@@ -320,6 +327,79 @@
     <p>What happened:<i></i></p>
     <p class="hint">It is working if you find yourself wanting to return to the work.</p>
   </div>
+  <footer><strong>If most of life feels flat, not just this work, stop here.</strong> Talk with a doctor, a therapist or someone you trust.
+  In danger, or thinking about ending your life? Call your local emergency number, or find a free helpline at <strong>findahelpline.com</strong>.</footer>
+</section>
+<section class="card" id="tools">
+  <h2>Thinking tools</h2>
+  <p>Find your cause, then pick <strong>one</strong> tool. It is a way into this week's move, not an extra task.</p>
+  <div class="tools">
+    <div><h3>Depleted</h3><p>None. Rest is the move.</p><p class="leave">Leave alone: All of them, until the energy is back.</p></div>
+    <div><h3>Fallow</h3><p>None needed. Keep wandering.</p><p class="leave">Leave alone: Anything that asks for a result.</p></div>
+    <div><h3>Afraid</h3><p><strong>Worst idea first:</strong> Set a timer for ten minutes and make the worst version you can, where nobody will see it.</p><p><strong>Draw a prompt:</strong> Let chance give you one odd instruction, and follow it for ten minutes. No second draw.</p><p><strong>Eight in eight minutes:</strong> Fold a sheet into eight boxes and put a different idea in each, one minute at a time.</p><p class="leave">Leave alone: First principles, Six hats, Imagine it failed.</p></div>
+    <div><h3>Borrowed</h3><p><strong>First principles:</strong> Cross out everything that is only custom, then build the smallest version from what is left.</p><p><strong>What's missing:</strong> Ask what is never there, who is never there and what nobody says, then make something about that.</p><p><strong>Two into one:</strong> Take two things you love that don't belong together, and make a small third thing that is neither.</p><p class="leave">Leave alone: How would they do it, SCAMPER.</p></div>
+    <div><h3>Outgrown</h3><p><strong>One tight rule:</strong> Ban your favorite tool or habit, or allow only one of something, and make something small inside that rule.</p><p><strong>Provocation:</strong> Write "PO:" and something absurd about the work, ask what is interesting about it, and try one real idea from the answer.</p><p><strong>Borrow from another field:</strong> Say the problem without words from your craft, ask who else has it, and bring back one thing they do.</p><p class="leave">Leave alone: SCAMPER, Three must-haves.</p></div>
+    <div><h3>Taste gap</h3><p><strong>Name the gap:</strong> Say what is off in one plain sentence, turn it into one skill, and practice only that.</p><p><strong>Make it smaller:</strong> Halve it until it feels almost silly, then do that.</p><p><strong>Three-line look back:</strong> After each session, write what you did, when it felt alive, and what to try next time.</p><p class="leave">Leave alone: How would they do it, Mix and match grid.</p></div>
+    <div><h3>Crowded out</h3><p><strong>If-then plan:</strong> Tie one tiny action to something that already happens every day: "If it is this moment, then I will do that."</p><p><strong>Make it smaller:</strong> Halve it until it feels almost silly, then do that.</p><p><strong>Stop while it's going well:</strong> Stop when you know what comes next, write one line about it, and start there next time.</p><p class="leave">Leave alone: Six hats, Mix and match grid.</p></div>
+    <div><h3>Captured</h3><p><strong>What if:</strong> Change one fact about the work or your reasons for it, ask three times what would have to be different, and make a small piece of that world.</p><p><strong>Ten years back and ahead:</strong> Ask what you would have loved about this ten years ago, and what you'll be glad you made ten years from now. Do one thing that suits both.</p><p><strong>Assumption reversal:</strong> Write three things that are always true of this kind of work, reverse one, and make a small piece where it holds.</p><p class="leave">Leave alone: Three must-haves, Smallest real test.</p></div>
+    <div><h3>Wrong project</h3><p><strong>Pull test:</strong> Leave your options for a day, and do the one you caught yourself thinking about.</p><p><strong>What if:</strong> Change one fact about the work or your reasons for it, ask three times what would have to be different, and make a small piece of that world.</p><p><strong>Inversion:</strong> List five ways to make it dull, find the one you already do, and do the reverse once.</p><p class="leave">Leave alone: SCAMPER, Finish it ugly.</p></div>
+  </div>
+  <footer><strong>If most of life feels flat, not just this work, stop here.</strong> Talk with a doctor, a therapist or someone you trust.
+  In danger, or thinking about ending your life? Call your local emergency number, or find a free helpline at <strong>findahelpline.com</strong>.</footer>
+</section>
+<section class="card" id="prompts">
+  <h2>Random prompts</h2>
+  <p>Pick a number from 1 to 48 before you look, or cut these up and draw one from a jar. Spend ten minutes with it. No second draw.</p>
+  <ol class="prompts">
+    <li>Make the quiet part the subject.</li>
+    <li>Use only what is within reach.</li>
+    <li>Begin with the ending.</li>
+    <li>Do it as if nobody had done it before.</li>
+    <li>Leave a door open somewhere in it.</li>
+    <li>Make it for one person, and don't tell them.</li>
+    <li>Use the wrong hand.</li>
+    <li>Swap the background and the foreground.</li>
+    <li>Let it be too short.</li>
+    <li>Give the smallest part the most room.</li>
+    <li>Make it smell of something.</li>
+    <li>What would it be like at 4 a.m.?</li>
+    <li>Repeat one thing until it changes.</li>
+    <li>Ask it a question, and make the answer.</li>
+    <li>Do the boring part beautifully.</li>
+    <li>Make a version for a mouse.</li>
+    <li>Tell the truth in one place and lie in another.</li>
+    <li>Use a material you'd usually throw away.</li>
+    <li>Stop just before it is finished.</li>
+    <li>Make it out of doors.</li>
+    <li>Let the weather decide something.</li>
+    <li>Hide a joke where nobody will find it.</li>
+    <li>What if it were older than you?</li>
+    <li>Give it a quarter turn, and carry on.</li>
+    <li>Make the edges matter more than the middle.</li>
+    <li>Use three of something, then break the pattern.</li>
+    <li>Work with your eyes closed for one minute.</li>
+    <li>Give it a terrible title, then earn it.</li>
+    <li>Make something that needs to be held.</li>
+    <li>Say it without the word you most want to use.</li>
+    <li>Let two parts argue.</li>
+    <li>Put a window in it.</li>
+    <li>Make the slowest version.</li>
+    <li>What does it sound like in the next room?</li>
+    <li>Begin where you'd usually give up.</li>
+    <li>Make a present for who you were at nine.</li>
+    <li>Keep the mistake and hide the rest.</li>
+    <li>Make it look as if it arrived by post.</li>
+    <li>Use only things that are blue, or that feel blue.</li>
+    <li>What would it do on its day off?</li>
+    <li>Make it from memory, without checking.</li>
+    <li>Let someone else choose the first mark.</li>
+    <li>Build it around a gap.</li>
+    <li>Make it kinder.</li>
+    <li>Make it stranger by one step, not ten.</li>
+    <li>Treat an ordinary object as if it were holy.</li>
+    <li>Do it once with great care, and once with none.</li>
+    <li>Thank it, and begin the next one.</li>
+  </ol>
   <footer><strong>If most of life feels flat, not just this work, stop here.</strong> Talk with a doctor, a therapist or someone you trust.
   In danger, or thinking about ending your life? Call your local emergency number, or find a free helpline at <strong>findahelpline.com</strong>.</footer>
 </section>

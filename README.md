@@ -1,8 +1,8 @@
 # Creative Rekindle
 
-Has your creative work slowed down or stopped? This project helps you find the likely cause and try one small thing for a week. It is for any craft: writing, music, art, design, cooking, code, teaching.
+Has your creative work slowed down or stopped? This project is for finding the joy in making things again. You look for the likely cause, then try one small thing for a week. It is for any craft: writing, music, art, design, cooking, code, teaching.
 
-Slowdowns have different causes, and the fix for one makes another worse. Discipline helps a crowded calendar and harms exhaustion. Rest helps exhaustion and feeds fear. So this starts with the cause, not with tips.
+Slowdowns have different causes, and the fix for one can make another worse. Discipline helps a crowded calendar and harms exhaustion. Rest helps exhaustion and feeds fear. So this starts with the cause, not with tips.
 
 ## The two-minute self-check
 
@@ -47,14 +47,20 @@ In the Claude app:
 
 **With any other AI.** Copy the box in [PROMPT.md](PROMPT.md) and paste it into a chat.
 
-**On paper.** Print [the cards](cards/cards.pdf). There is one self-check page and one page for each cause. You don't need an AI.
+**On paper.** Print [the cards](cards/cards.pdf). There is a self-check page, a page for each cause, a page of thinking tools and a page of random prompts. You don't need an AI.
+
+## Thinking tools
+
+Once you know what is slowing you down, a good tool can make the first step easier and more fun. There are 37 here, matched to the causes: first principles, inversion, lateral thinking, random prompts, cross-field borrowing, tight rules, and ways to notice how your own mind works.
+
+[Find the one that fits](tools/README.md). If you aren't stuck and just want a nudge, you can start there too.
 
 ## What happens in a conversation
 
 1. It checks how you are first. If most of life feels flat, it stops being about creativity and points to real support.
 2. It asks up to four questions, one at a time.
 3. It names one likely cause, says how sure it is, and asks if that rings true.
-4. It gives you one small experiment for about a week, including one thing to stop doing.
+4. It gives you one small experiment for about a week, including one thing to stop doing. If a thinking tool would help, it builds one in.
 5. When you come back, it asks what happened, and changes course if nothing moved.
 
 Save the note it gives you. The AI may not remember you next time.
@@ -63,12 +69,12 @@ Save the note it gives you. The AI may not remember you next time.
 
 - This is a practical guide. It is not a clinical or scientific test, and it can't diagnose anything.
 - No clinician has reviewed it.
-- The nine causes are a starting point. No real cases have tested them yet.
+- The nine causes will grow and change as people tell us what helped them and what didn't.
 - What you type into an AI is covered by that company's privacy terms, not by this project.
 
 ## Help improve it
 
-The most useful thing you can offer is a true story, especially "I tried this and it didn't help." Stories are not open yet. [CONTRIBUTING.md](CONTRIBUTING.md) explains why, and what you can do now. Please don't post personal stories in issues or pull requests, because they are public straight away.
+The most useful thing you can tell us is whether an experiment helped, especially if it didn't. [Tick four boxes](https://docs.google.com/forms/d/e/1FAIpQLSfTSbU0po6KPe0_QAtxNE_LEGHyIbTLLWqGZKBaeI6jcTRtMQ/viewform): there is nowhere to type, and it doesn't ask who you are. We don't collect stories, so please don't post them in issues or pull requests either, because those are public straight away. [CONTRIBUTING.md](CONTRIBUTING.md) says what else you can do now.
 
 ## License
 

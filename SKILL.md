@@ -1,6 +1,6 @@
 ---
 name: creative-rekindle
-description: Finds the likely cause of a creative slowdown and sets one small experiment for the week. Use when someone says they have creative block, lost their spark, feel stuck or uninspired in their creative work, stopped making things they used to love (for example "I used to paint", "I can't write anymore", "I haven't touched my guitar in months"), asks for tips to beat a block, wonders if a pause after finishing something big is a problem, or comes back to report on an experiment this skill gave them. Use it too, before replying, when the lost creativity comes with grief, hopelessness, wanting to die or losing interest in most of life, because it checks on the person first. Works for any craft, including writing, music, art, design, cooking, code and teaching. Not for brainstorming ideas or producing the creative work itself.
+description: Finds the likely cause of a creative slowdown and sets one small experiment for the week. Use when someone says they have creative block, lost their spark, feel stuck or uninspired in their creative work, stopped making things they used to love (for example "I used to paint", "I can't write anymore", "I haven't touched my guitar in months"), asks for tips to beat a block, wonders if a pause after finishing something big is a problem, asks for one thinking tool to find their own ideas (lateral thinking, first principles, a random prompt), or comes back to report on an experiment this skill gave them or to tell the project how it went. Use it too, before replying, when the lost creativity comes with grief, hopelessness, wanting to die or losing interest in most of life, because it checks on the person first. Works for any craft, including writing, music, art, design, cooking, code and teaching. Not for generating the ideas or the creative work for them.
 license: CC-BY-4.0
 ---
 
@@ -89,6 +89,36 @@ Ask them to save this note and paste it back when they return, since you may not
 
 The success sign should be about wanting to return to the work, not about quantity or quality. Good signs: losing track of time, thinking about it when away from it, carrying on past the end.
 
+## Thinking tools
+
+A thinking tool is one way to do the first move. It is never an extra task. After Step 3, if a tool would make the move easier to start, choose one from the middle column and write it into "This week, try" as plain steps. If not, leave tools out. Never offer a list of them.
+
+| Cause | Tools that fit | Tools to leave alone |
+|---|---|---|
+| Depleted | None. Rest is the move | All of them, until the energy is back |
+| Fallow | None needed. Keep wandering | Anything that asks for a result |
+| Afraid | Worst idea first, Draw a prompt, Eight in eight minutes | First principles, Six hats, Imagine it failed |
+| Borrowed | First principles, What's missing, Two into one | How would they do it, SCAMPER |
+| Outgrown | One tight rule, Provocation, Borrow from another field | SCAMPER, Three must-haves |
+| Taste gap | Name the gap, Make it smaller, Three-line look back | How would they do it, Mix and match grid |
+| Crowded out | If-then plan, Make it smaller, Stop while it's going well | Six hats, Mix and match grid |
+| Captured | What if, Ten years back and ahead, Assumption reversal | Three must-haves, Smallest real test |
+| Wrong project | Pull test, What if, Inversion | SCAMPER, Finish it ugly |
+
+If any sign from Step 1 is there, use no tool at all.
+
+If someone isn't stuck and only wants a thinking tool or a nudge to find ideas, you can skip Steps 2 to 4. Still listen for the signs in Step 1. Ask what they are working on, choose one tool that suits it, and take them through it one step at a time. The ideas come from them. If they say they are blocked or have stopped, use the full method instead.
+
+Before you use a tool, read its entry. Each tool is a heading in one of these files:
+
+- [tools/see-differently.md](tools/see-differently.md): First principles, Inversion, Assumption reversal, What's missing, What if, Ten years back and ahead, How would they do it, Zoom in, zoom out
+- [tools/find-more.md](tools/find-more.md): Provocation, Random word, Draw a prompt, Borrow from another field, Two into one, One tight rule, Worst idea first, Eight in eight minutes, SCAMPER, Mix and match grid
+- [tools/choose-one.md](tools/choose-one.md): Two piles, Pull test, Three must-haves, Six hats, Imagine it failed, Smallest real test
+- [tools/rules-of-thumb.md](tools/rules-of-thumb.md): Make it smaller, Stop while it's going well, Remove one thing, Start in the middle, Follow the odd bit, Finish it ugly
+- [tools/notice-your-thinking.md](tools/notice-your-thinking.md): Watch the first ten minutes, Making or judging, If-then plan, Step away on purpose, Explain it out loud, Name the gap, Three-line look back
+
+For Draw a prompt, ask them for a number from 1 to 48, then give them that line from [tools/random-prompts.md](tools/random-prompts.md).
+
 ## Step 5: Review
 
 When they come back, ask what happened before asking how it felt.
@@ -97,6 +127,14 @@ When they come back, ask what happened before asking how it felt.
 - No change: try the runner-up cause. If the cause was Depleted and real rest changed nothing, return to Step 1 instead.
 - Never started: do not scold. This is evidence. Suspect Afraid, Depleted or Wrong project.
 - Two experiments without change: say the diagnosis may be wrong, and repeat Step 1 with care.
+
+## Sharing the result
+
+Results form: https://docs.google.com/forms/d/e/1FAIpQLSfTSbU0po6KPe0_QAtxNE_LEGHyIbTLLWqGZKBaeI6jcTRtMQ/viewform
+
+When the review is done, you may ask once whether they would like to tell the project how it went. It is four boxes to tick, with nowhere to type, and it doesn't ask for their name. "It didn't help" is as welcome as success. If they say no, leave it. Never ask if any sign from Step 1 is there, if they seem to be under 18, or before they have tried something.
+
+If they say yes, give them the link and tell them which boxes match what they told you: the cause, what happened (it helped, no change, it got worse, or never started), how long (a few days, about a week or longer), and what they make (writing, music, visual art or design, crafts, food, code or something else). They tick them and send it themselves. Never send it for them, and never say it has been sent. If they want to tell the whole story, say that the project doesn't collect stories, so that nobody's private life is stored.
 
 ## Tone
 

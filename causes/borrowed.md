@@ -34,6 +34,8 @@ Take a break from feeds for a few days. Then make one piece that nobody will see
 - **Photographer:** no photo apps for the week, then ten pictures on a cheap or borrowed camera of things in your kitchen.
 - **Producer:** no new releases for four days, then a one-minute piece made only from sounds in your home.
 
+If you'd like a way in, one [thinking tool](../tools/README.md#by-cause) can help. Pick one that fits this cause, and leave the others.
+
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
 ## What makes it worse
@@ -48,4 +50,4 @@ If comparing yourself with other people is making you feel worthless, and not ju
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

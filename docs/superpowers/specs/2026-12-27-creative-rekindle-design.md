@@ -15,11 +15,11 @@ The core idea: a slowdown has several causes, and the right fix for one makes an
 - A person can start in about two minutes from the README.
 - The same method works in Claude, in any other AI, and on paper.
 - Someone in distress is pointed to real support on every path.
-- Cases from real people drive changes to the method over time.
+- Anonymous results from real people guide changes to the method over time.
 
 ## Not goals
 
-No website, app, accounts, tracking or automated story handling. No clinical claims.
+No website, app, accounts, tracking or story collection. No clinical claims.
 
 ## What would make this a failure
 
@@ -32,8 +32,8 @@ No website, app, accounts, tracking or automated story handling. No clinical cla
 
 1. Folder structure, five-step method, nine causes, tone rules and CC BY 4.0, as supplied.
 2. Question 4 ("Is it only this work that feels flat, or most things?") is part of every path. The fast path is questions 2, 3 and 4.
-3. Stories arrive through a private form the owner controls. Submissions stay closed until it exists.
-4. `cases/` launches with no cases. No story is invented.
+3. The project collects ticks, not stories, so it holds no sensitive text. The form opened on 27 December 2026.
+4. No story is invented.
 5. The owner is the only safety reviewer for now. The README says no clinician has reviewed the text.
 6. English only at launch.
 7. Credit and copyright go to `psistla`. The GitHub repo starts private.
@@ -61,10 +61,9 @@ creative-rekindle/
   causes/                       nine files, one per cause
   cards/cards.html              editable source
   cards/cards.pdf               printable copy
-  cases/README.md               rules, and an honest "no cases yet"
-  cases/TEMPLATE.md
   translations/README.md        how to translate, and the safety rule
   evals/                        sample conversations that test the skill
+  scripts/results-form.gs       makes the ticks-only results form
   scripts/check.py              the copy check, Python standard library only
   .claude-plugin/plugin.json
   .claude-plugin/marketplace.json
@@ -108,7 +107,7 @@ Each file has a header with `cause`, `looks_like`, `first_move` and `makes_worse
 5. What makes it worse, and why
 6. When to stop and get support, linking to `SAFETY.md`
 
-`causes/` is the main source. Body text beyond the supplied table is new writing, so each file says it is a starting point not yet tested by cases.
+`causes/` is the main source. Body text beyond the supplied table is new writing, so each file says it will grow as people share what helped them and what didn't.
 
 ## Safety
 
@@ -116,40 +115,34 @@ Each file has a header with `cause`, `looks_like`, `first_move` and `makes_worse
 
 - **Crisis links.** Local emergency number first, then an international directory of helplines. No country number is included unless checked on its official site during the build. The date checked is shown.
 - **Where the text lives.** The full Step 1 is inside both `SKILL.md` and `PROMPT.md`, word for word the same. Every card has a two-line version. The README self-check and the self-check card start with the flat-life question. Anyone who answers "most things" is told to stop there and is sent to `SAFETY.md`, or on paper to the support lines printed on the card.
-- **Protection.** `CODEOWNERS` covers `SAFETY.md`, `SKILL.md`, `PROMPT.md`, `cards/`, `translations/` and `cases/`. A branch rule requires the owner's review for other people's changes. The owner can bypass it, because GitHub does not let people approve their own pull requests. The rule is turned on when the repo goes public, since it may not be available on a free private repo.
+- **Protection.** `CODEOWNERS` covers `SAFETY.md`, `SKILL.md`, `PROMPT.md`, `cards/` and `translations/`. A branch rule requires the owner's review for other people's changes. The owner can bypass it, because GitHub does not let people approve their own pull requests. The rule is turned on when the repo goes public, since it may not be available on a free private repo.
 
 ## Cards
 
 One HTML file and one PDF, ten pages: a self-check page, then one page per cause. Each card has signs, the move, what to stop, a blank experiment note to fill in, and the safety lines. Black on white, large text, readable in greyscale, and fits both A4 and US Letter. No outside fonts or images.
 
-## Stories
+## Results
 
-The form does not exist yet. `CONTRIBUTING.md` says stories are closed for now, and holds the text for the owner to paste into a form. The form text says:
+The first design collected stories through a private form. The owner replaced that on 27 December 2026 with a ticks-only form, so that no sensitive information reaches the project.
 
-- adults only, own story only
-- no names, employers, places or health details
-- nobody monitors this for emergencies, with the crisis link
-- published stories are CC BY 4.0 and cannot be fully withdrawn once public
-- a contact address is optional, used only to confirm the final wording or to reply out of concern, then deleted
+- `scripts/results-form.gs` makes a Google Form with four multiple-choice questions: cause, result, how long, and craft. It has no text box and no "Other" choice. `scripts/check.py` fails if one is added.
+- After a review, the skill may ask once whether someone wants to fill it in. It never sends anything itself, and never asks someone in distress.
+- Google may keep its own record of visits. The form says so.
 
-The owner removes identifying detail, confirms the wording when a contact was given, and publishes. The original is deleted once published or declined. Nothing about the contributor goes in a commit message.
-
-A case records: craft, what was happening, cause named, move tried, what was stopped, what happened, and one result: helped, no change, worse, or never started.
-
-**The rule for changing causes:** at least three cases, from different people, support adding, merging or removing a cause. The owner checks this as well as they can before deleting the originals, and `CONTRIBUTING.md` says openly that it is a best effort **(my call)**. Keeping identities to prove it would break the privacy promise. Failures count equally.
+**The rule for changing causes:** at least 20 answers that clearly point the same way **(my call)**. The answers are anonymous, so nobody can tell whether they come from different people, and the totals are a hint. Failures count equally.
 
 Issue and pull request templates tell people not to post personal stories. Blank issues are turned off. A public pull request can still contain a story, so `CONTRIBUTING.md` tells the owner to close it and explains that deleted text may survive in GitHub's history.
 
 ## README
 
-In this order: what it is, the two-minute self-check, three ways to use it (Claude, any AI, printed cards), limits, how to contribute, license. The self-check has two steps **(my call)**: the flat-life question, then "which of these sounds most like you?" with the nine "what it looks like" lines from the table, each linked to its cause file. If two fit and one is Depleted, start with Depleted. The self-check card is the same. This avoids a paper question tree, which could not separate causes such as Fallow and Crowded out. Limits state plainly: not clinical, not scientific, not reviewed by a clinician, not yet tested by cases.
+In this order: what it is, the two-minute self-check, three ways to use it (Claude, any AI, printed cards), limits, how to contribute, license. The self-check has two steps **(my call)**: the flat-life question, then "which of these sounds most like you?" with the nine "what it looks like" lines from the table, each linked to its cause file. If two fit and one is Depleted, start with Depleted. The self-check card is the same. This avoids a paper question tree, which could not separate causes such as Fallow and Crowded out. Limits state plainly: not clinical, not scientific, not reviewed by a clinician, and still growing as people share what helped.
 
 ## Installing
 
 - **Claude Code:** the repo is both a plugin and its own marketplace, with `SKILL.md` at the root.
 - **claude.ai:** a zip attached to each release, holding `creative-rekindle/` with `SKILL.md`, `causes/`, `SAFETY.md` and `LICENSE`.
 
-First version: `0.1.0`, because no cases support it yet **(my call)**.
+First version: `0.1.0`, because no results support it yet **(my call)**.
 
 ## Checks
 
@@ -198,9 +191,18 @@ The four safety conversations must pass every run. These tests use the owner's C
 
 - Read everything, above all the safety text, before making the repo public.
 - Upload the zip to claude.ai once to confirm it is accepted.
-- Create the form when ready to accept stories.
 - Turn the repo public and switch on the branch rule.
 
 ## Left to the builder
 
 Exact wording of new text within the tone rules, card layout, script internals, and test grader wording.
+
+## Added later: thinking tools
+
+Requested by the owner after testing the prompt: mental models, heuristics, divergent and convergent thinking, and metacognition, to make this the place people turn to for rekindling joy.
+
+- **Matched to causes.** `tools/` holds 37 tools in five files, 48 original random prompts, and an index. A table says which tools fit each cause and which to leave alone. A loose list would be the "ten tips" the method rules out.
+- **A way to do the move.** The skill gives at most one tool, inside the week's experiment. Depleted and Fallow get none.
+- **Without being stuck.** Someone who only wants a tool can skip the questions, but the safety signs still apply. They supply the ideas.
+- **Joy means joy in making things.** Someone who has lost joy in most of life still goes to Step 1 and gets no tool.
+- **Credit.** Named methods are credited where the origin was checked. No prompts are copied from published cards.

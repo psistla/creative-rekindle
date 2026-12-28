@@ -7,7 +7,7 @@ makes_worse: More discipline or a challenge
 
 # Depleted
 
-You are tired, and the tiredness is not about the work. The work is just where you notice it. Making things takes attention and patience, and right now you have little of either left over.
+You are tired in general, and the work is where you notice it. Making things takes attention and patience, and right now you have little of either left over.
 
 ## Signs
 
@@ -27,11 +27,13 @@ Tired before starting; even easy, loved work feels heavy.
 
 **Real rest with an end date and no output.**
 
-Choose an end date about a week away. Until then, make nothing and don't measure anything. The date matters because it turns stopping into a decision and not a slow drift. Rest means whatever restores you: sleep, walking, cooking something simple, seeing a friend.
+Choose an end date about a week away. Until then, make nothing and don't measure anything. With a date, you have decided to stop. Without one, it is easy to drift. Rest means whatever restores you: sleep, walking, cooking something simple, seeing a friend.
 
 - **Writer:** no drafting, no notes and no "useful" reading until Sunday week. Read something for pleasure, or nothing.
 - **Musician:** the instrument stays in its case for seven days. Listen to music only if you want to.
 - **Programmer:** no side project for a week, and the laptop is closed after work. Take a short walk in the time you would have used.
+
+Leave the [thinking tools](../tools/README.md) alone for now.
 
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
@@ -39,7 +41,7 @@ It is working if you find yourself wanting to return to the work. How much you m
 
 **More discipline or a challenge.**
 
-A 30-day challenge or a stricter routine spends energy you don't have. When it fails, you are left tired and ashamed, which is a harder place to start from.
+A 30-day challenge or a stricter routine spends energy you don't have. If it fails, you may feel ashamed as well as tired, and that is a harder place to start from.
 
 ## When to stop and get support
 
@@ -47,4 +49,4 @@ Rest should bring back at least a little energy. If a week or two of real rest c
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

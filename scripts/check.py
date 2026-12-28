@@ -10,6 +10,7 @@ from pathlib import Path
 CAUSES = ["depleted", "fallow", "afraid", "borrowed", "outgrown",
           "taste-gap", "crowded-out", "captured", "wrong-project"]
 FIELDS = ["cause", "looks_like", "first_move", "makes_worse"]
+TOOL_FILES = ["see-differently", "find-more", "choose-one", "rules-of-thumb", "notice-your-thinking"]
 HELP = "findahelpline.com"
 CARD_SAFETY = ("If most of life feels flat, not just this work, stop here. Talk with a doctor, a therapist "
                "or someone you trust. In danger, or thinking about ending your life? Call your local "
@@ -36,6 +37,13 @@ def section(text, title):
 def table(text):
     rows = re.findall(r"^\| (.+?) \| (.+?) \| (.+?) \| (.+?) \|$", text, re.M)
     return [list(r) for r in rows if r[0] != "Cause"]
+
+
+def tool_table(text):
+    """Rows of the three-column cause table, with links reduced to their text."""
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    rows = re.findall(r"^\| ([^|]+) \| ([^|]+) \| ([^|]+) \|$", text, re.M)
+    return [r for r in rows if r[0] != "Cause"]
 
 
 def card_texts(page):
@@ -97,14 +105,49 @@ def problems(root):
     for name, text in (("README.md", readme), ("cards/cards.html", self_check)):
         if FLAT_QUESTION not in text:
             out.append(f"{name}: self-check lacks the flat-life question")
-    for step in ("Core idea", "Step 1", "Step 2", "Step 4", "Step 5", "Tone"):
+    for step in ("Core idea", "Step 1", "Step 2", "Step 4", "Step 5", "Sharing the result", "Tone"):
         if section(skill, step) != section(prompt, step):
             out.append(f"PROMPT.md: {step} differs from SKILL.md")
 
-    for slug in ["self-check", *CAUSES]:
+    tools = {h for f in TOOL_FILES for h in re.findall(r"^## (.+)$", read(f"tools/{f}.md"), re.M)}
+    guide = dict(re.findall(r"^- \*\*(.+?):\*\* (.+)$", prompt, re.M))
+    if set(guide) != tools:
+        out.append(f"PROMPT.md: tool list differs from tools/: {', '.join(sorted(set(guide) ^ tools))}")
+    for tool in sorted(tools):
+        if tool not in (section(skill, "Thinking tools") or ""):
+            out.append(f"SKILL.md: does not list the tool {tool}")
+    rows = tool_table(skill)
+    if [r[0] for r in rows] != [s[0] for s in source]:
+        out.append("SKILL.md: tool table does not list the nine causes in order")
+    for name, text in (("PROMPT.md", prompt), ("tools/README.md", read("tools/README.md"))):
+        if tool_table(text) != rows:
+            out.append(f"{name}: tool table differs from SKILL.md")
+    intro = [(section(t, "Thinking tools") or "").split("\n\n")[:5] for t in (skill, prompt)]
+    if intro[0] != intro[1]:
+        out.append("PROMPT.md: Thinking tools differs from SKILL.md")
+    tool_card = cards.get("tools", "")
+    for cause, fit, avoid in rows:
+        for tool in fit.split(", ") + avoid.split(", "):
+            if tool not in tools and cause not in ("Depleted", "Fallow"):
+                out.append(f"SKILL.md: unknown tool {tool} for {cause}")
+        lines = [f"{t}: {guide[t]}" for t in fit.split(", ") if t in guide]
+        if any(x not in tool_card for x in [*lines, f"Leave alone: {avoid}."]):
+            out.append(f"cards/cards.html: tools card does not match {cause}")
+    for line in re.findall(r"^\d+\. (.+)$", read("tools/random-prompts.md"), re.M):
+        if line not in cards.get("prompts", ""):
+            out.append(f"cards/cards.html: prompts card lacks: {line}")
+
+    for slug in ["self-check", *CAUSES, "tools", "prompts"]:
         text = cards.get(slug, "")
         if CARD_SAFETY not in text:
             out.append(f"cards/cards.html: {slug} card lacks the safety lines")
+
+    form = read("scripts/results-form.gs")
+    for cause in (r[0] for r in source):
+        if f"'{cause}'" not in form:
+            out.append(f"scripts/results-form.gs: does not list the cause {cause}")
+    if re.search(r"TextItem|showOtherOption", form):
+        out.append("scripts/results-form.gs: must not let people type anything")
 
     head = header(skill)
     if head.get("name") != "creative-rekindle":

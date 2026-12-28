@@ -28,11 +28,13 @@ Can do it easily; bored; nothing surprises them.
 
 **A self-chosen constraint or an unfamiliar medium.**
 
-Pick one rule that takes away your usual way out, or try a medium where you are a beginner. Choose it yourself, because a rule set by someone else soon feels like homework.
+Pick one rule that takes away your usual way out, or try a medium where you are a beginner. Choose it yourself, because a rule set by someone else can feel like homework.
 
 - **Writer:** one page a day using only words of one syllable.
 - **Guitarist:** take off two strings and find something to play on the rest.
 - **Programmer:** build something tiny and pointless in a language you have never used.
+
+If you'd like a way in, one [thinking tool](../tools/README.md#by-cause) can help. Pick one that fits this cause, and leave the others.
 
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
@@ -48,4 +50,4 @@ Boredom with one craft is ordinary. If nothing at all interests you, including t
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

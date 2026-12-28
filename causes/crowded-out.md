@@ -7,7 +7,7 @@ makes_worse: Searching for deeper meaning
 
 # Crowded out
 
-Nothing is wrong with your wish to make things. There is no room for it. Work, care, travel or chores fill the time first, and the creative work gets whatever is left, which is usually nothing.
+You still want to make things, but there is no room for it. Work, care, travel or chores fill the time first, and the creative work gets whatever is left, which is usually nothing.
 
 ## Signs
 
@@ -34,6 +34,8 @@ Choose one short slot, the same time and place each day or on a few set days. Tw
 - **Musician:** the instrument stays on a stand by the door, and you play for ten minutes before dinner on Monday, Wednesday and Friday.
 - **Writer:** a notebook in your bag and one paragraph on the train, always on the way home.
 
+If you'd like a way in, one [thinking tool](../tools/README.md#by-cause) can help. Pick one that fits this cause, and leave the others.
+
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
 ## What makes it worse
@@ -48,4 +50,4 @@ If there is no room because you are caring for others or working without a break
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

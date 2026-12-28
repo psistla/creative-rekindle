@@ -7,7 +7,7 @@ makes_worse: More planning or research
 
 # Afraid
 
-You want to make the thing, and something in you treats it as a risk: being judged, being ordinary, or finding out you can't do it. Fear often looks like perfectionism, research or tidying up.
+You want to make the thing, and something in you treats it as a risk: being judged, being ordinary, or finding out you can't do it. Fear can look like perfectionism, research or tidying up.
 
 ## Signs
 
@@ -34,13 +34,15 @@ Make something bad on purpose, where nobody will see it. If it is meant to be ba
 - **Musician:** record one silly song on your phone in a single take, then don't listen back until next week.
 - **Designer:** make the ugliest poster you can for an event that doesn't exist.
 
+If you'd like a way in, one [thinking tool](../tools/README.md#by-cause) can help. Pick one that fits this cause, and leave the others.
+
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
 ## What makes it worse
 
 **More planning or research.**
 
-More planning and research feel responsible, but they are a comfortable way of not starting. Every extra day of preparation also raises what the piece has to live up to.
+More planning and research feel responsible, but they are a comfortable way of not starting. Each extra day of preparation can also raise what the piece has to live up to.
 
 ## When to stop and get support
 
@@ -48,4 +50,4 @@ Being nervous about creative work is common. If fear or worry is running through
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

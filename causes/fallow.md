@@ -34,13 +34,15 @@ Go looking, with no plan to use what you find. Keep a box, a pocket or a folder,
 - **Cook:** walk through a market you don't know and buy one ingredient because it looks interesting.
 - **Teacher:** sit in on a class in a subject you know nothing about.
 
+Leave the [thinking tools](../tools/README.md) alone for now.
+
 It is working if you find yourself wanting to return to the work. How much you made, or how good it is, doesn't count.
 
 ## What makes it worse
 
 **Treating it as a failure.**
 
-Treating the quiet as failure makes you force the next piece before there is anything in it. It also turns a pleasant pause into a worrying one.
+If you treat the quiet as failure, you may force the next piece before there is anything in it. It can also turn a pleasant pause into a worrying one.
 
 ## When to stop and get support
 
@@ -48,4 +50,4 @@ A fallow stretch is calm. If yours feels empty or hopeless, or if you lost someo
 
 ---
 
-This page is a starting point. No real cases have tested it yet. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).
+This page will grow as people tell us what helped them and what didn't. See [how causes change](https://github.com/psistla/creative-rekindle/blob/main/CONTRIBUTING.md#how-causes-change).

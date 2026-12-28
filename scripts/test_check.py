@@ -33,6 +33,15 @@ BREAKS = [
     ("README.md", "Is it only this work", "Is it this", "lacks the flat-life question"),
     ("README.md", "](causes/afraid.md)", "](causes/fallow.md)", "README.md: does not match looks_like"),
     ("README.md", "Sees exactly how far", "Sees how far", "README.md: does not match looks_like"),
+    ("SKILL.md", "| Pull test, What if", "| Pull test, Guesswork", "unknown tool Guesswork"),
+    ("PROMPT.md", "| Pull test, What if", "| What if, Pull test", "tool table differs"),
+    ("PROMPT.md", "use no tool at all", "be careful", "Thinking tools differs"),
+    ("PROMPT.md", "- **Inversion:**", "- **Backwards:**", "tool list differs"),
+    ("tools/random-prompts.md", "Make it kinder.", "Make it nicer.", "prompts card lacks"),
+    ("cards/cards.html", "Halve it until", "Shrink it until", "tools card does not match"),
+    ("PROMPT.md", "Never send it for them", "Send it for them", "Sharing the result differs"),
+    ("scripts/results-form.gs", "'Afraid'", "'Scared'", "does not list the cause Afraid"),
+    ("scripts/results-form.gs", "addMultipleChoiceItem", "addTextItem", "must not let people type"),
     ("README.md", "](SAFETY.md)", "](SAFE.md)", "broken link SAFE.md"),
 ]
 
