@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="A campfire: three flames above two crossed logs" width="240">
+</p>
+
 # Creative Rekindle
 
 Has your creative work slowed down or stopped? This project is for finding the joy in making things again. You look for the likely cause, then try one small thing for a week. It is for any craft: writing, music, art, design, cooking, code, teaching.
@@ -64,6 +68,16 @@ Once you know what is slowing you down, a good tool can make the first step easi
 5. When you come back, it asks what happened, and changes course if nothing moved.
 
 Save the note it gives you. The AI may not remember you next time.
+
+## Fitting it into your week
+
+1. **Day one, about ten minutes.** Do the self-check or have the conversation. Write down what you'll try, what you'll stop and the day you'll look again. The cards have a space for this.
+2. **During the week, 20 minutes or less a day.** Do that one thing and leave the rest of this project alone. If your one thing is rest, just rest. You might miss days, or never start. That tells you something too.
+3. **A week later, about ten minutes.** Look at your note, or paste it back into the chat. Write down what happened before you decide how it went.
+   - If you feel pulled back to the work, keep going and make it slightly bigger.
+   - If nothing changed, try the next cause that sounds like you. If you rested and nothing changed, read [SAFETY.md](SAFETY.md) instead.
+
+When the work is going well, you don't need any of this. Come back if it slows down, or pick up a [thinking tool](tools/README.md) when you want a nudge.
 
 ## Limits
 
