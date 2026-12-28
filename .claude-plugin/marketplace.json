@@ -1,0 +1,12 @@
+{
+  "name": "creative-rekindle",
+  "description": "Help for people whose creative work has slowed.",
+  "owner": { "name": "psistla" },
+  "plugins": [
+    {
+      "name": "creative-rekindle",
+      "source": "./",
+      "description": "Finds the likely cause of a creative slowdown and sets one small experiment for the week."
+    }
+  ]
+}
