@@ -34,6 +34,15 @@ Open the one that fits best. It tells you what to try this week and what to stop
 
 A slowdown isn't always a problem. Some are the quiet stretch between two pieces of work.
 
+## What makes it different
+
+- **It looks for the cause first.** You won't get a list of tips. The same advice can help one person and set another back.
+- **It checks on you before the work.** If most of life feels flat, it stops and points you to real support.
+- **You get one small thing to try.** It takes 20 minutes or less a day for about a week, and it comes with one thing to stop doing.
+- **You do the making.** It won't write, paint or compose for you.
+- **It can be wrong, and says so.** It tells you how sure it is and asks if the cause rings true. If nothing changes, it looks again.
+- **It doesn't collect your story.** The only thing you can send us is four ticked boxes, and only if you want to.
+
 ## Three ways to use it
 
 **With Claude.** In Claude Code, run these two commands, then say something like "I used to paint and I've stopped."
@@ -68,6 +77,27 @@ Once you know what is slowing you down, a good tool can make the first step easi
 5. When you come back, it asks what happened, and changes course if nothing moved.
 
 Save the note it gives you. The AI may not remember you next time.
+
+## Usage example
+
+This conversation is made up, to show how it works.
+
+> **You:** I used to paint every week. Now I open the sketchbook, look at other people's art for an hour, and close it.
+>
+> **Claude:** The hour of looking stands out. One question before I guess at why: is it only the painting that feels flat, or most things?
+>
+> **You:** Only the painting. I'd still love to do it if nobody ever saw it. I just freeze.
+>
+> **Claude:** I think you're likely afraid of it going badly, and the looking puts off the start. I'd be wrong if you felt too tired to paint at all.
+>
+> - **This week, try:** ten minutes a day, make a deliberately bad painting that nobody will see.
+> - **This week, stop:** looking at other people's art before you paint.
+> - **You will know it is working if:** you find yourself wanting to go back to it.
+> - **Look again on:** seven days from today.
+>
+> Does that ring true?
+
+A week later, you come back and say what happened. If it helped, you make it slightly bigger. If it didn't, you look for another cause together.
 
 ## Fitting it into your week
 
