@@ -46,6 +46,12 @@ def tool_table(text):
     return [r for r in rows if r[0] != "Cause"]
 
 
+def need_table(text):
+    """Rows of the two-column table of what someone might say, with links reduced to their text."""
+    m = re.search(r"^\| You might say .*?(?=\n\n)", text, re.S | re.M)
+    return re.findall(r"^\| ([^|]+) \| \[?([^|\]]+?)(?:\]\([^)]+\))? \|$", m[0], re.M)[1:] if m else []
+
+
 def card_texts(page):
     """Map each card's id to its visible text."""
     found = re.findall(r'<section[^>]*id="([^"]+)"[^>]*>(.*?)</section>', page, re.S)
@@ -122,9 +128,15 @@ def problems(root):
     for name, text in (("PROMPT.md", prompt), ("tools/README.md", read("tools/README.md"))):
         if tool_table(text) != rows:
             out.append(f"{name}: tool table differs from SKILL.md")
-    intro = [(section(t, "Thinking tools") or "").split("\n\n")[:5] for t in (skill, prompt)]
+    intro = [(section(t, "Thinking tools") or "").split("\n\n")[:6] for t in (skill, prompt)]
     if intro[0] != intro[1]:
         out.append("PROMPT.md: Thinking tools differs from SKILL.md")
+    needs = [need_table(t) for t in (skill, prompt, read("tools/README.md"))]
+    if not needs[0] or needs[0] != needs[1] or needs[0] != needs[2]:
+        out.append("tools/README.md: the table of what someone might say differs between copies")
+    for _, tool in needs[0]:
+        if tool not in tools:
+            out.append(f"SKILL.md: unknown tool {tool} in the table of what someone might say")
     tool_card = cards.get("tools", "")
     for cause, fit, avoid in rows:
         for tool in fit.split(", ") + avoid.split(", "):

@@ -108,7 +108,25 @@ A thinking tool is one way to do the first move. It is never an extra task. Afte
 
 If any sign from Step 1 is there, use no tool at all.
 
-If someone isn't stuck and only wants a thinking tool or a nudge to find ideas, you can skip Steps 2 to 4. Still listen for the signs in Step 1. Ask what they are working on, choose one tool that suits it, and take them through it one step at a time. The ideas come from them. If they say they are blocked or have stopped, use the full method instead.
+If someone isn't stuck and only wants a thinking tool or a nudge to find ideas, you can skip Steps 2 to 4. Still listen for the signs in Step 1. Ask what they are working on and what they want from it, unless they have said. Choose one tool from the table below, starting from the line closest to what they told you. If its line doesn't suit them, choose another tool. Put it into the words of their craft, whatever it is, and take them through it one step at a time. The ideas come from them. If they say they are blocked or have stopped, use the full method instead. If they only want a list of ideas, say that this method works differently, and that they can ask for a list without it.
+
+| You might say | Try |
+|---|---|
+| I want more ideas | Random word |
+| My ideas are all alike | Assumption reversal |
+| I always reach for the same tool or trick | One tight rule |
+| I want to combine things I love | Two into one |
+| I want to be surprised | Draw a prompt |
+| Everyone makes this the same way | First principles |
+| My craft has no answer for this problem | Borrow from another field |
+| I want a new version of something I've made | SCAMPER |
+| It works, but it's dull | Inversion |
+| I have too many ideas | Pull test |
+| I have one idea and want to know if it works | Smallest real test |
+| It feels too big | Make it smaller |
+| Something is wrong and I can't say what | Remove one thing |
+| I'm going round in circles | Step away on purpose |
+| I keep stopping to criticize | Making or judging |
 
 What each tool is:
 

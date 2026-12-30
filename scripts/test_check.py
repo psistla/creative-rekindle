@@ -42,6 +42,8 @@ BREAKS = [
     ("PROMPT.md", "Never send it for them", "Send it for them", "Sharing the result differs"),
     ("scripts/results-form.gs", "'Afraid'", "'Scared'", "does not list the cause Afraid"),
     ("scripts/results-form.gs", "addMultipleChoiceItem", "addTextItem", "must not let people type"),
+    ("PROMPT.md", "| I have too many ideas | Pull test |", "| I have too many ideas | SCAMPER |", "table of what someone might say differs"),
+    ("SKILL.md", "| It feels too big | Make it smaller |", "| It feels too big | Guesswork |", "unknown tool Guesswork in the table"),
     ("README.md", "](SAFETY.md)", "](SAFE.md)", "broken link SAFE.md"),
 ]
 

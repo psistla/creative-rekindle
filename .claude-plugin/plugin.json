@@ -1,6 +1,6 @@
 {
   "name": "creative-rekindle",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds the likely cause of a creative slowdown and sets one small experiment for the week.",
   "author": { "name": "psistla" },
   "repository": "https://github.com/psistla/creative-rekindle",

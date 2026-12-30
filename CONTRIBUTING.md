@@ -39,7 +39,7 @@ Changes to [SAFETY.md](SAFETY.md), to Step 1 of the method, or to the safety lin
 
 Everything in the method must be identical in `SKILL.md` and `PROMPT.md`, except where `SKILL.md` points to the cause and tool files and `PROMPT.md` spells the tools out.
 
-Tools live in `tools/`. If you add, rename or remove one, also change its line in `PROMPT.md`, the list in `SKILL.md` and the index in `tools/README.md`. The table that matches tools to causes is in `SKILL.md`, `PROMPT.md`, `tools/README.md` and on the tools card. The random prompts are also on a card.
+Tools live in `tools/`. If you add, rename or remove one, also change its line in `PROMPT.md`, the list in `SKILL.md` and the index in `tools/README.md`. The table that matches tools to causes is in `SKILL.md`, `PROMPT.md`, `tools/README.md` and on the tools card. The table that matches tools to what someone says is in `SKILL.md`, `PROMPT.md` and `tools/README.md`. The random prompts are also on a card.
 
 If you have Python, this tells you what you missed. It also runs on every pull request.
 

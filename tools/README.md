@@ -28,13 +28,21 @@ If you aren't stuck and just want a nudge:
 |---|---|
 | I want more ideas | [Random word](find-more.md#random-word) |
 | My ideas are all alike | [Assumption reversal](see-differently.md#assumption-reversal) |
-| I have too many ideas | [Pull test](choose-one.md#pull-test) |
-| I can't start | [Make it smaller](rules-of-thumb.md#make-it-smaller) |
-| I'm going round in circles | [Step away on purpose](notice-your-thinking.md#step-away-on-purpose) |
-| Something is wrong and I can't say what | [Remove one thing](rules-of-thumb.md#remove-one-thing) |
+| I always reach for the same tool or trick | [One tight rule](find-more.md#one-tight-rule) |
 | I want to combine things I love | [Two into one](find-more.md#two-into-one) |
 | I want to be surprised | [Draw a prompt](find-more.md#draw-a-prompt) |
+| Everyone makes this the same way | [First principles](see-differently.md#first-principles) |
+| My craft has no answer for this problem | [Borrow from another field](find-more.md#borrow-from-another-field) |
+| I want a new version of something I've made | [SCAMPER](find-more.md#scamper) |
+| It works, but it's dull | [Inversion](see-differently.md#inversion) |
+| I have too many ideas | [Pull test](choose-one.md#pull-test) |
+| I have one idea and want to know if it works | [Smallest real test](choose-one.md#smallest-real-test) |
+| It feels too big | [Make it smaller](rules-of-thumb.md#make-it-smaller) |
+| Something is wrong and I can't say what | [Remove one thing](rules-of-thumb.md#remove-one-thing) |
+| I'm going round in circles | [Step away on purpose](notice-your-thinking.md#step-away-on-purpose) |
 | I keep stopping to criticize | [Making or judging](notice-your-thinking.md#making-or-judging) |
+
+For a first step in your own craft, see [examples by craft](by-craft.md).
 
 ## All of them
 
