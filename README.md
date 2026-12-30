@@ -34,6 +34,16 @@ Open the one that fits best. It tells you what to try this week and what to stop
 
 A slowdown isn't always a problem. Some are the quiet stretch between two pieces of work.
 
+## If you're not stuck
+
+If the work is going well and you want somewhere new to take it, skip the causes and pick one thinking tool. The ideas will be your own.
+
+- **Want more ideas?** Try [One tight rule](tools/find-more.md#one-tight-rule), [Two into one](tools/find-more.md#two-into-one) or [Eight in eight minutes](tools/find-more.md#eight-in-eight-minutes).
+- **Want a surprise?** Pick a number from 1 to 48 and follow that line in the [random prompts](tools/random-prompts.md) for ten minutes.
+- **Too many ideas?** Try the [Pull test](tools/choose-one.md#pull-test).
+
+With an AI, say something like "I'm not stuck. I write songs and I'd like a nudge somewhere new." It will take you through one tool, a step at a time.
+
 ## What makes it different
 
 - **It looks for the cause first.** You won't get a list of tips. The same advice can help one person and set another back.
