@@ -206,3 +206,9 @@ Requested by the owner after testing the prompt: mental models, heuristics, dive
 - **Without being stuck.** Someone who only wants a tool can skip the questions, but the safety signs still apply. They supply the ideas.
 - **Joy means joy in making things.** Someone who has lost joy in most of life still goes to Step 1 and gets no tool.
 - **Credit.** Named methods are credited where the origin was checked. No prompts are copied from published cards.
+
+## Added in 0.1.1: matching tools to what people say
+
+- **One table for people who aren't stuck.** It pairs 15 things someone might say with one tool each. `scripts/check.py` keeps the three copies the same.
+- **Examples by craft.** `tools/by-craft.md` gives one way to begin in each of 13 crafts.
+- **Tests now.** There are 24 sample conversations, and six are tagged `safety`. These numbers replace the ones in "Testing the skill" above.
